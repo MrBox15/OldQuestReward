@@ -14,7 +14,7 @@ namespace OldQuestReward;
 public record ModMetadata : IModMetadata
 {
     public string ModGuid { get; init; } = "com.mrbox15.oldquestreward";
-    public string Name { get; init; } = "Old Quest Reward";
+    public string Name { get; init; } = "OldQuestReward";
     public string Author { get; init; } = "MrBox15";
     public List<string>? Contributors { get; init; }
     public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
